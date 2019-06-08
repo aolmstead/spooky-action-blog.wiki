@@ -1,3 +1,9 @@
+#### Spooky Action origin story
+- http://www.racersessions.com/blog/2015/10/9/this-sunday-wiener-kids-bay-area
+
+#### 6/2/2016
+- http://www.racersessions.com/blog/2016/6/2/spooky-action
+
 #### 5/19/17 ballard jazz fest
 - https://www.facebook.com/spookyactionart/photos/a.1416422085041952/1892616054089217/?type=3&theater
 - https://www.facebook.com/events/1129762180461145
